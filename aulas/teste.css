@@ -1,0 +1,13 @@
+h1{
+background: #0011ff;
+color: rgba(0, 0, 0, 0.5);
+}
+
+div{
+background: aquamarine;
+width: 90px;
+height: 90px;
+padding: 60px;
+border: 30px solid darkgrey;
+}
+
