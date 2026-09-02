@@ -1,0 +1,81 @@
+body{
+    font-family: Arial;
+    margin: 40px;
+}
+.comprar{
+    background-color: tomato;
+    color: rgb(255, 255, 255);
+    border-radius: 4px;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid rgb(255, 32, 32);
+
+
+    
+}
+p, span{
+    font-size: 20px;
+}
+img{
+ margin: 10px;
+ width: 600px;
+border-radius: 6px;
+
+}
+
+.preco{
+background: #f9f9f9;
+border-radius: 4px;
+padding: 5px 10px;
+margin: auto;
+border: 1px solid #e5fce0;
+font-weight: bold;
+}
+
+h1{
+font-size: 40px;
+}
+
+.grid{
+    display: grid;
+grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+
+}
+
+
+
+.titulo{
+ background: #F3F4F6;
+ border: 0.5px solid #e5e5e554;
+ border-radius: 4px ;
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: auto;
+}
+
+.info{
+display: grid;
+place-items: start;
+place-self: start;
+}
+
+.pagamento{
+margin-top: 30px;
+width: 200px;
+}
+
+.descricao{
+background: #fbfcfd;
+border: 1px solid#f8f7f7 ;
+font-size: 20px;
+}
+
+.retorno{
+    background: rgb(255, 112, 86);
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: white;
+}

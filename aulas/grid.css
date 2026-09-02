@@ -1,0 +1,42 @@
+body{
+
+    font-family: Arial;
+}
+h1{
+    text-align: center;
+
+}
+
+.produto{
+margin-top: 0px;
+color: rgb(54, 2, 2);
+}
+
+.item{
+border: 1px solid #e7e7e7;
+background: #f7f7f7;
+border-radius: 4px;
+padding: 30px;
+margin-bottom: 20px;
+}
+
+span{
+    color: tomato;
+}
+.comprar{
+    background-color: tomato;
+    color: rgb(48, 6, 6);
+    border-radius: 4px;
+    text-decoration: none;
+    padding: 10px 20px;
+    
+}
+
+div{
+    padding-bottom: 20px;
+
+}
+.grid{
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+}
